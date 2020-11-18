@@ -1,14 +1,14 @@
 # Autonomous driving framework
 
-
+![](https://user-images.githubusercontent.com/25290947/99581268-85c10580-29ae-11eb-8ee6-0abe3450f643.png)
 
 ### States
 The state of the Greenbot is indicated by a byte, which will be modified based on the QR code that was read by the side camera. The following outlines the possible states for the Greenbot:
 
 -1: Halt
-0: Stand by
-1: Found white QR code; state: beginning of row; command: drive forward
-2: Found green QR code; state: in row; command: take image then drive forward
-3: Found black QR code; state: at the end of row; command: turn corner and find the next row
-4: Found red QR code; state: found the next  row; command: turn into row
-5: Found pink QR code; state: at the end of row; command: turn around to take images of other side of the row
+0: Stand by  
+1: Found white QR code; state: beginning of row; command: drive forward  
+2: Found green QR code; state: in row; command: take image then drive forward  
+3: Found black QR code; state: at the end of row; command: turn corner and find the next row  
+4: Found red QR code; state: found the next  row; command: turn into row  
+5: Found pink QR code; state: at the end of row; command: turn around to take images of other side of the row  
