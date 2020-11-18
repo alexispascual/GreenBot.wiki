@@ -12,3 +12,4 @@ The state of the Greenbot is indicated by a byte, which will be modified based o
 3: Found black QR code; state: at the end of row; command: turn corner and find the next row  
 4: Found red QR code; state: found the next  row; command: turn into row  
 5: Found pink QR code; state: at the end of row; command: turn around to take images of other side of the row  
+6: Found blue QR code; state: end of operations; command: stand by  
