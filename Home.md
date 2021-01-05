@@ -13,3 +13,9 @@ The state of the Greenbot is indicated by a byte, which will be modified based o
 4: Found red QR code; state: found the next  row; command: turn into row  
 5: Found pink QR code; state: at the end of row; command: turn around to take images of other side of the row  
 6: Found blue QR code; state: end of operations; command: stand by  
+
+# IP addresses
+This is simply for note taking purposes. These would change when connected to a different network, and when the DHCP lease expires.
+
+Udoo: 172.30.145.226
+Control Station: 129.100.228.211
